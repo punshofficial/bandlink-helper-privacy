@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy / Политика конфиденциальности — BandLink Helper</title>
+  <style>
+    :root {
+      --bg: #f7f7f8;
+      --panel: #ffffff;
+      --text: #151515;
+      --muted: rgba(21, 21, 21, 0.62);
+      --border: rgba(21, 21, 21, 0.08);
+      --accent: #f8253e;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      color: var(--text);
+      font: 15px/1.65 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 28px 28px 22px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(248, 37, 62, 0.06) 0%, rgba(248, 37, 62, 0.02) 100%);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(248, 37, 62, 0.08);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .content {
+      padding: 26px 28px 30px;
+    }
+
+    .lang-section + .lang-section {
+      margin-top: 34px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .lang-title {
+      margin: 0 0 18px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px 20px;
+      padding: 0;
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.95em;
+      background: rgba(21, 21, 21, 0.05);
+      padding: 0.1em 0.35em;
+      border-radius: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="hero">
+        <div class="eyebrow">BandLink Helper</div>
+        <h1>Политика конфиденциальности / Privacy Policy</h1>
+        <div class="subtitle">
+          Last updated / Дата обновления: 2026-03-24<br>
+          Developer / Publisher: <strong>PUNSH</strong><br>
+          Contact email: <a href="mailto:punsh.official@gmail.com">punsh.official@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="content">
+        <section class="lang-section" lang="ru">
+          <div class="lang-title">Русская версия</div>
+
+          <h2>1. Общая информация</h2>
+          <p>
+            BandLink Helper — это Chrome-расширение для работы с <code>band.link</code>. Расширение предоставляет пользовательские функции, включая загрузку данных об артистах и релизах, управление настройками и генерацию описаний релизов с использованием стороннего AI-сервиса.
+          </p>
+          <p>
+            Эта политика конфиденциальности описывает, какие данные может обрабатывать расширение, как эти данные используются, где они хранятся и в каких случаях могут передаваться третьим сторонам.
+          </p>
+
+          <h2>2. Какие данные может обрабатывать расширение</h2>
+          <p>Для работы своих функций расширение может обрабатывать следующие категории данных:</p>
+          <ul>
+            <li>данные текущей сессии пользователя на <code>band.link</code>, необходимые для функций, связанных с BandLink</li>
+            <li>содержимое страницы и ресурсы сайта, необходимые для работы функций расширения на <code>band.link</code></li>
+            <li>данные об артистах, релизах и связанную с ними метаинформацию, возвращаемые API BandLink</li>
+            <li>текст, который пользователь вводит в интерфейсе расширения, включая API key, системный промпт и настройки по артистам</li>
+            <li>сгенерированный текст, метаданные запросов, сведения о моделях, балансе и истории запросов, возвращаемые <code>Polza AI</code></li>
+            <li>настройки расширения и кэшированные данные, сохраняемые в <code>chrome.storage.sync</code> и <code>chrome.storage.local</code></li>
+          </ul>
+          <p>
+            Расширение не запрашивает больше данных, чем требуется для пользовательских функций, описанных в интерфейсе расширения и карточке Chrome Web Store.
+          </p>
+
+          <h2>3. Как используются данные</h2>
+          <p>Расширение использует обрабатываемые данные только для следующих целей:</p>
+          <ul>
+            <li>загрузка данных об артистах и релизах из BandLink</li>
+            <li>управление настройками, связанными с артистами</li>
+            <li>генерация описаний релизов по запросу пользователя</li>
+            <li>отображение баланса, цен моделей и истории запросов, связанных с аккаунтом <code>Polza AI</code></li>
+            <li>сохранение настроек расширения и сохранение пользовательского состояния между сессиями браузера</li>
+          </ul>
+          <p>
+            Расширение не использует данные для рекламы, профилирования или перепродажи.
+          </p>
+
+          <h2>4. Передача данных третьим сторонам</h2>
+          <p>Расширение может передавать данные только следующим сервисам и только в рамках соответствующих функций:</p>
+          <ul>
+            <li><code>api.band.link</code> и связанным endpoint'ам BandLink — для загрузки информации об артистах и релизах, а также выполнения действий, связанных с BandLink</li>
+            <li><code>polza.ai</code> — для генерации текста и загрузки dashboard-информации, связанной с API key пользователя</li>
+          </ul>
+          <p>
+            Данные сессии BandLink используются только для запросов к API BandLink и не передаются в <code>Polza AI</code>.
+          </p>
+          <p>
+            Разработчик не продаёт пользовательские данные третьим сторонам и не передаёт их рекламным сетям, дата-брокерам или аналитическим сервисам для целей, не связанных с работой расширения.
+          </p>
+
+          <h2>5. Локальное хранение</h2>
+          <p>Расширение хранит часть данных в браузере:</p>
+          <ul>
+            <li><code>chrome.storage.sync</code> может содержать API key, выбранную модель, системный промпт и настройки по артистам</li>
+            <li><code>chrome.storage.local</code> может содержать кэш dashboard-данных, списки артистов и текущий контекст артиста</li>
+          </ul>
+          <p>
+            Эти данные сохраняются только для поддержки функций расширения и пользовательских настроек.
+          </p>
+
+          <h2>6. Срок хранения данных</h2>
+          <p>Данные, сохранённые в хранилище браузера, сохраняются до тех пор, пока:</p>
+          <ul>
+            <li>пользователь не изменит или не удалит их</li>
+            <li>расширение не перезапишет их обновлёнными значениями</li>
+            <li>пользователь не удалит расширение</li>
+          </ul>
+          <p>
+            Расширение не хранит обрабатываемые данные на отдельном сервере разработчика за пределами сторонних сервисов, которые прямо используются его функциями.
+          </p>
+
+          <h2>7. Безопасность</h2>
+          <p>
+            Расширение предназначено для передачи данных только по защищённым соединениям, таким как HTTPS.
+          </p>
+          <p>
+            Чувствительные данные сессии BandLink используются только в объёме, необходимом для работы пользовательских функций расширения.
+          </p>
+
+          <h2>8. Контроль со стороны пользователя</h2>
+          <p>Пользователь может управлять данными следующим образом:</p>
+          <ul>
+            <li>изменять или удалять настройки в интерфейсе расширения</li>
+            <li>удалять данные расширения через механизмы хранения Chrome</li>
+            <li>удалить расширение</li>
+          </ul>
+          <p>
+            Пользователь также может прекратить обработку данных, связанных с BandLink, просто не используя расширение на <code>band.link</code>, а передачу данных для генерации текста — не используя функции генерации.
+          </p>
+
+          <h2>9. Дети</h2>
+          <p>Расширение не предназначено для детей.</p>
+
+          <h2>10. Изменения политики</h2>
+          <p>
+            Эта политика конфиденциальности может обновляться. Если изменения будут существенными, обновлённая версия будет опубликована по текущему URL политики, а дата в верхней части страницы будет изменена.
+          </p>
+
+          <h2>11. Контакты</h2>
+          <p>Если у вас есть вопросы о политике конфиденциальности или обработке данных в BandLink Helper, свяжитесь с нами:</p>
+          <ul>
+            <li><strong>PUNSH</strong></li>
+            <li><a href="mailto:punsh.official@gmail.com">punsh.official@gmail.com</a></li>
+          </ul>
+
+          <div class="footer">
+            BandLink Helper не является официальным продуктом BandLink.
+          </div>
+        </section>
+
+        <section class="lang-section" lang="en">
+          <div class="lang-title">English Version</div>
+
+          <h2>1. Overview</h2>
+          <p>
+            BandLink Helper is a Chrome extension for working with <code>band.link</code>. The extension provides user-facing features such as loading artist and release information, managing extension settings, and generating release descriptions through a third-party AI service.
+          </p>
+          <p>
+            This Privacy Policy explains what data the extension handles, how the data is used, where the data is stored, and when the data may be shared.
+          </p>
+
+          <h2>2. Data the extension handles</h2>
+          <p>To provide its functionality, the extension may handle the following categories of data:</p>
+          <ul>
+            <li>session data available in the user's current <code>band.link</code> session and required for BandLink-related features</li>
+            <li>website content and resources needed for extension features on <code>band.link</code></li>
+            <li>artist, release, and related metadata returned by BandLink APIs</li>
+            <li>text entered by the user in the extension interface, including API key, system prompt, and artist-related settings</li>
+            <li>generated text, request metadata, model information, balance information, and request history returned by <code>Polza AI</code></li>
+            <li>extension settings and cached data stored in <code>chrome.storage.sync</code> and <code>chrome.storage.local</code></li>
+          </ul>
+          <p>
+            The extension does not request more data than is necessary for the user-facing features described in the extension UI and Chrome Web Store listing.
+          </p>
+
+          <h2>3. How the data is used</h2>
+          <p>The extension uses handled data only for the following purposes:</p>
+          <ul>
+            <li>loading artist and release information from BandLink</li>
+            <li>managing artist-related settings inside the extension</li>
+            <li>generating release descriptions requested by the user</li>
+            <li>showing balance, model pricing, and request history information related to the connected <code>Polza AI</code> account</li>
+            <li>saving extension settings and preserving the user experience across browser sessions</li>
+          </ul>
+          <p>
+            The extension does not use handled data for advertising, profiling, or resale.
+          </p>
+
+          <h2>4. Third-party services and data sharing</h2>
+          <p>
+            The extension may transmit data to the following services only when required for the corresponding feature:
+          </p>
+          <ul>
+            <li><code>api.band.link</code> and related BandLink endpoints, to load artist and release information and perform user-requested actions related to BandLink</li>
+            <li><code>polza.ai</code>, to generate text and load dashboard information related to the user's API key</li>
+          </ul>
+          <p>
+            BandLink session data is used only for requests to BandLink APIs and is not transmitted to <code>Polza AI</code>.
+          </p>
+          <p>
+            The developer does not sell user data to third parties and does not share user data with data brokers, advertisers, or analytics providers for unrelated purposes.
+          </p>
+
+          <h2>5. Local storage</h2>
+          <p>The extension stores some data in browser storage:</p>
+          <ul>
+            <li><code>chrome.storage.sync</code> may contain settings such as API key, selected model, system prompt, and per-artist settings</li>
+            <li><code>chrome.storage.local</code> may contain cached dashboard data, artist lists, and current artist context</li>
+          </ul>
+          <p>
+            This data is stored only to support extension features and user preferences.
+          </p>
+
+          <h2>6. Data retention</h2>
+          <p>Data stored in browser storage remains there until:</p>
+          <ul>
+            <li>the user changes or removes it</li>
+            <li>the extension overwrites it with updated values</li>
+            <li>the user removes the extension</li>
+          </ul>
+          <p>
+            The extension does not intentionally retain handled data on a separate developer-controlled server outside the third-party services explicitly used by the extension.
+          </p>
+
+          <h2>7. Security</h2>
+          <p>
+            The extension is intended to transmit handled data only over secure connections such as HTTPS.
+          </p>
+          <p>
+            Sensitive session data from BandLink is used only within the scope necessary to provide the extension's user-facing features.
+          </p>
+
+          <h2>8. User choices and controls</h2>
+          <p>Users can control extension data in the following ways:</p>
+          <ul>
+            <li>by updating or removing settings in the extension UI</li>
+            <li>by removing extension data through Chrome extension storage controls</li>
+            <li>by uninstalling the extension</li>
+          </ul>
+          <p>
+            Users may also stop data handling related to BandLink by not using the extension on <code>band.link</code>, and may stop text-generation related transmissions by not requesting generation features.
+          </p>
+
+          <h2>9. Children</h2>
+          <p>The extension is not intended for children.</p>
+
+          <h2>10. Changes to this Privacy Policy</h2>
+          <p>
+            This Privacy Policy may be updated from time to time. If the policy changes materially, the updated version will be posted at the current privacy policy URL and the date at the top of this document will be updated.
+          </p>
+
+          <h2>11. Contact</h2>
+          <p>If you have questions about this Privacy Policy or data handling related to BandLink Helper, contact:</p>
+          <ul>
+            <li><strong>PUNSH</strong></li>
+            <li><a href="mailto:punsh.official@gmail.com">punsh.official@gmail.com</a></li>
+          </ul>
+
+          <div class="footer">
+            BandLink Helper is not an official BandLink product.
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
